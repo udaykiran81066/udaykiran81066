@@ -4,6 +4,12 @@
 
 I build business software with C#/.NET and AI applications with Python.
 
+## Tech I use
+**Languages:** C#, Python, SQL, HTML, CSS  
+**Backend:** .NET 10, Blazor, EF Core, FastAPI, SQLAlchemy  
+**Data and AI:** SQL Server, PostgreSQL, ChromaDB, LangChain  
+**Tools:** Docker, GitHub Actions
+
 ## Featured projects
 
 ### [StockFlow](https://github.com/udaykiran81066/stockflow)
@@ -17,11 +23,5 @@ Answers legal questions from Indian statutes, with source citations.
 - PDF ingestion, vector retrieval and a cited LLM answer chain
 - JWT authentication, case management and query history
 - Four of five roadmap phases complete; React frontend is next
-
-## Tech I use
-**Languages:** C#, Python, SQL, HTML, CSS  
-**Backend:** .NET 10, Blazor, EF Core, FastAPI, SQLAlchemy  
-**Data and AI:** SQL Server, PostgreSQL, ChromaDB, LangChain  
-**Tools:** Docker, GitHub Actions
 
 ![Language stack](https://www.gitskins.com/api/section/stack?username=udaykiran81066&theme=github-dark)
